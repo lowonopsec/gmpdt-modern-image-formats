@@ -1,0 +1,11 @@
+# Build output (native workers and GMPDT builds are release artifacts, not source)
+bin/
+obj/
+*.user
+.vs/
+__pycache__/
+*.pyc
+zig-cache/
+object-*/
+sources/
+*.download

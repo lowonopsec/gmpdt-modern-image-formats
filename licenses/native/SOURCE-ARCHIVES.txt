@@ -1,0 +1,6 @@
+bpg.tar.gz  c0788e23bdf1a7d36cb4424ccb2fae4c7789ac94949563c4ad0e2569d3bf0095  https://bellard.org/bpg/libbpg-0.9.8.tar.gz
+flif.tar.gz  968cc64489a904ee215c95d8ecfb6020755fb710426f4d7a8d1a7d890fde0029  https://codeload.github.com/FLIF-hub/FLIF/tar.gz/770442c5a8cb5185aec4d31d5eef7430327b4c0e
+fuif.tar.gz  0b94bcd6b2abcd1560a292db27774266c2b06f09f101813ab9261c890aea4cf5  https://codeload.github.com/cloudinary/fuif/tar.gz/49ff10b50431ddbcaa70308e779c21ad0ea3a6f4
+openjpeg.tar.gz  c2bb373d68286ef475713f251504f59be6e44980dc5c56314bd4a7681fc69fce  https://codeload.github.com/uclouvain/openjpeg/tar.gz/6c4a29b00211eb0430fa0e5e890f1ce5c80f409f
+libheif.tar.gz  ef8e86a4e5670b7338a58b17553e306b8be88e506587b265dfdfe44495896999  https://codeload.github.com/strukturag/libheif/tar.gz/413e2a87e6a70b3eccc3a3adc5801179dd2d9e00
+photosauce.nativecodecs.libheif.1.23.5-preview1.nupkg  4a37165c54541142016d042f753e7385b00e0f9871558497f75a46a6075936cc  https://api.nuget.org/v3-flatcontainer/photosauce.nativecodecs.libheif/1.23.5-preview1/photosauce.nativecodecs.libheif.1.23.5-preview1.nupkg
