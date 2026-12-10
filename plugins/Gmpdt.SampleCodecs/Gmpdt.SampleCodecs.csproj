@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>Gmpdt.SampleCodecs</AssemblyName>
+    <RootNamespace>Gmpdt.SampleCodecs</RootNamespace>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../sdk/Gmpdt.CodecSdk/Gmpdt.CodecSdk.csproj" />
+  </ItemGroup>
+</Project>

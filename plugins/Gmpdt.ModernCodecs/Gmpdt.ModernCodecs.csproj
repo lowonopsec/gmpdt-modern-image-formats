@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>Gmpdt.ModernCodecs</AssemblyName>
+    <RootNamespace>Gmpdt.ModernCodecs</RootNamespace>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../sdk/Gmpdt.CodecSdk/Gmpdt.CodecSdk.csproj" />
+    <PackageReference Include="CharLS.Managed" Version="0.9.0" />
+    <PackageReference Include="CoreJ2K" Version="2.3.3.91" />
+    <PackageReference Include="SharpAstro.Jxl" Version="3.24.1241" />
+    <PackageReference Include="SharpAstro.Jxr" Version="3.24.1241" />
+  </ItemGroup>
+</Project>
